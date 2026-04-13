@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "w4sim-push"
+version = "0.1.0"
+description = "A command-line tool to push project directories to GitHub with minimal input."
+readme = "README.md"
+requires-python = ">=3.7"
+authors = [
+  { name="w4sim" },
+]
+dependencies = [
+    "rich>=10.0.0",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+w4sim_push = "w4sim_push.cli:push_to_github"

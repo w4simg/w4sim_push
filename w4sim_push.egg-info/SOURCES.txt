@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+w4sim_push/__init__.py
+w4sim_push/cli.py
+w4sim_push.egg-info/PKG-INFO
+w4sim_push.egg-info/SOURCES.txt
+w4sim_push.egg-info/dependency_links.txt
+w4sim_push.egg-info/entry_points.txt
+w4sim_push.egg-info/requires.txt
+w4sim_push.egg-info/top_level.txt

@@ -1,0 +1,2 @@
+[console_scripts]
+w4sim_push = w4sim_push.cli:push_to_github
